@@ -14,7 +14,7 @@ const TRIPTYCH_PANELS = [
     imageSrc: '/src/assets/images/givers_auto_luxury_1795783342694.jpg',
     imageAlt: 'GIVERS AUTO SERVICE — Voitures et services automobiles',
     // Sur PC : recentrage sur le devant et la calandre de la voiture bien au milieu de la zone
-    desktopImgClass: 'w-[396.663px] h-[550px] object-cover object-[68%_60%] scale-[1.08]',
+    desktopImgClass: 'w-[518.656px] h-[550px] object-cover object-[68%_60%] scale-[1.08]',
     // Sur mobile : cadre 4:3 centré sur le devant du véhicule
     mobileFrameClass: 'aspect-[4/3] bg-[#08172E]',
     mobileImgClass: 'w-full h-full object-cover object-[58%_58%]',
@@ -132,20 +132,32 @@ export function Hero({ onSelectStructureContact }: HeroProps) {
 
       {/* VERSION TÉLÉPHONE ANDROID (< md) : Affichage indépendant sur fond bleu marine avec réglages propres à chaque image */}
       <div className="md:hidden bg-[#0B1F3B]">
-        <div className="px-4 pt-6 pb-5 bg-gradient-to-b from-[#07152B] to-[#0B1F3B] text-center">
-          <p className="text-[11px] font-semibold text-slate-200 tracking-wide mb-1.5">
+        <div className="relative overflow-hidden px-4 pt-6 pb-5 bg-[#0B1F3B] text-center">
+          <img
+            src={ETS_GIVERS_INFO.heroImageSrc}
+            alt=""
+            aria-hidden="true"
+            referrerPolicy="no-referrer"
+            className="pointer-events-none absolute inset-0 w-full h-full object-cover opacity-25"
+          />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#07152B]/85 via-[#0B1F3B]/75 to-[#0B1F3B]"
+          />
+
+          <p className="relative z-10 text-[11px] font-semibold text-slate-200 tracking-wide mb-1.5">
             Bienvenue chez ETS GIVERS
           </p>
 
-          <h1 className="font-display text-[1.45rem] leading-[1.15] font-extrabold text-white tracking-tight headline-balance">
+          <h1 className="relative z-10 font-display text-[1.45rem] leading-[1.15] font-extrabold text-white tracking-tight headline-balance">
             {ETS_GIVERS_INFO.headline}
           </h1>
 
-          <p className="mt-2 text-[13px] text-slate-200 leading-snug">
+          <p className="relative z-10 mt-2 text-[13px] text-slate-200 leading-snug">
             {ETS_GIVERS_INFO.subheadline}
           </p>
 
-          <div className="mt-4 flex flex-wrap items-center justify-center gap-2.5">
+          <div className="relative z-10 mt-4 flex flex-wrap items-center justify-center gap-2.5">
             <a
               href="#structures"
               className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-bold text-[#0B1F3B] bg-white hover:bg-slate-100 rounded-lg transition-colors whitespace-nowrap shrink-0"

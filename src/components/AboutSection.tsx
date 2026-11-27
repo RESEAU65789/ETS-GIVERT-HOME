@@ -3,8 +3,19 @@ import { ETS_GIVERS_INFO } from '../data/siteData';
 
 export function AboutSection() {
   return (
-    <section id="a-propos" className="bg-[#F8FAFC] border-b border-slate-200 py-16 lg:py-24">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="a-propos" className="relative overflow-hidden bg-[#F8FAFC] border-b border-slate-200 py-16 lg:py-24">
+      <img
+        src={ETS_GIVERS_INFO.heroImageSrc}
+        alt=""
+        aria-hidden="true"
+        referrerPolicy="no-referrer"
+        className="pointer-events-none absolute inset-0 w-full h-full object-cover opacity-[0.10]"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#F8FAFC] via-[#F8FAFC]/75 to-[#F8FAFC]"
+      />
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
           {/* Left column: ETS GIVERS identity & logo slot */}
           <div className="lg:col-span-5">
