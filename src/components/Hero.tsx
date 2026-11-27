@@ -14,7 +14,7 @@ const TRIPTYCH_PANELS = [
     imageSrc: '/src/assets/images/givers_auto_luxury_1795783342694.jpg',
     imageAlt: 'GIVERS AUTO SERVICE — Voitures et services automobiles',
     // Sur PC : recentrage sur le devant et la calandre de la voiture bien au milieu de la zone
-    desktopImgClass: 'w-[334.663px] h-[550px] object-cover object-[68%_60%] scale-[1.08]',
+    desktopImgClass: 'w-[396.663px] h-[550px] object-cover object-[68%_60%] scale-[1.08]',
     // Sur mobile : cadre 4:3 centré sur le devant du véhicule
     mobileFrameClass: 'aspect-[4/3] bg-[#08172E]',
     mobileImgClass: 'w-full h-full object-cover object-[58%_58%]',
